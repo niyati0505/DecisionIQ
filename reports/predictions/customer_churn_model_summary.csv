@@ -1,0 +1,6 @@
+Metric,Value
+Dataset Rows,93357
+Dataset Columns,7
+Training Samples,74685
+Testing Samples,18672
+Model,Random Forest Classifier

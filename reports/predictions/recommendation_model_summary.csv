@@ -1,0 +1,7 @@
+Metric,Value
+Total Records,99784
+Customers,93357
+Products,32216
+Recommendations Generated,164949
+Nearest Neighbors,5
+Algorithm,KNN Collaborative Filtering

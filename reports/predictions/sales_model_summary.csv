@@ -1,0 +1,6 @@
+Metric,Value
+Dataset Rows,22
+Dataset Columns,9
+Training Samples,17
+Testing Samples,5
+Model,Random Forest Regressor
