@@ -71,30 +71,24 @@ export default function SalesPredictionPage() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/predict/sales",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            year: Number(formData.year),
-            month: Number(formData.month),
-            quarter: Math.ceil(Number(formData.month) / 3),
-            total_orders: Number(formData.total_orders),
-            total_products: Number(formData.total_products),
-            average_order_value: Number(
-              formData.average_order_value
-            ),
-            average_review_score: Number(
-              formData.average_review_score
-            ),
-            average_delivery_days: Number(
-              formData.average_delivery_days
-            ),
-          }),
-        }
-      );
+  "https://decision-iq-api.vercel.app/predict/sales",
+  {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      year: Number(formData.year),
+      month: Number(formData.month),
+      quarter: Math.ceil(Number(formData.month) / 3),
+      total_orders: Number(formData.total_orders),
+      total_products: Number(formData.total_products),
+      average_order_value: Number(formData.average_order_value),
+      average_review_score: Number(formData.average_review_score),
+      average_delivery_days: Number(formData.average_delivery_days),
+    }),
+  }
+);
 
       if (!response.ok) {
         throw new Error();
