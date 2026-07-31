@@ -71,7 +71,7 @@ export default function SalesPredictionPage() {
 
     try {
       const response = await fetch(
-  "https://decision-iq-q688m3y3j-niyatiseth2303-7634s-projects.vercel.app/predict/sales",
+  "https://decision-iq-api.vercel.app/predict/sales",
   {
     method: "POST",
     headers: {
@@ -90,14 +90,18 @@ export default function SalesPredictionPage() {
   }
 );
 
-      if (!response.ok) {
-        throw new Error();
-      }
+      const result = await response.json();
 
-      const data = await response.json();
+console.log("Status:", response.status);
+console.log("Response:", result);
 
-      setPrediction(data.predicted_sales);
-    } catch {
+if (!response.ok) {
+  throw new Error(JSON.stringify(result));
+}
+
+setPrediction(result.predicted_sales);
+    } catch (err){
+      console.error("Error:", err);
       setError("Unable to connect to FastAPI.");
     } finally {
       setLoading(false);
