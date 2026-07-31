@@ -71,7 +71,7 @@ export default function SalesPredictionPage() {
 
     try {
       const response = await fetch(
-  "https://decision-iq-api.vercel.app/predict/sales",
+  "https://decision-iq-q688m3y3j-niyatiseth2303-7634s-projects.vercel.app/predict/sales",
   {
     method: "POST",
     headers: {
