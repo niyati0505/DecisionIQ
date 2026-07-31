@@ -12,6 +12,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "https://decision-iq-chi.vercel.app",
+        " https://decision-gvy2srebk-niyatiseth2303-7634s-projects.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
